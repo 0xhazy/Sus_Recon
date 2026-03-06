@@ -1,0 +1,12 @@
+# binaries
+sus_recon
+*.out
+*.o
+
+# editor
+*.swp
+*.swo
+*~
+
+# build
+build/
